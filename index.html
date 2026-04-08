@@ -31,17 +31,26 @@
           src="./aset-Ecommerce/dreamina-2025-12-04-4991-Minimalist and modern logo design, websi....jpeg"
           alt=""
         />
-        <h1 class="brand-name">FURNIRO</h1>
-        <nav>
+        <header>
+          <div class="logo">
+            <img src="https://via.placeholder.com/100" />
+
+
+            <i class="fa-solid fa-bars humberger__button" id="btn"></i>
+          </div>
+        </header>
+
+        <!-- NAV MOBILE -->
+        <div class="nav-mobile" id="navMobile">
           <a href="#">Home</a>
-          <a href="">shop</a>
-          <a href="">About</a>
-          <a href="">Contact</a>
-        </nav>
-        <div class="icon">
-          <a href=""><i class="fa-solid fa-magnifying-glass"></i></a>
-          <a href=""><i class="fa-regular fa-heart"></i></a>
-          <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
+          <a href="#">Shop</a>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+        </div>
+
+        <!-- OVERLAY -->
+        <div class="overlay" id="overlay"></div>
+
         </div>
       </div>
       <div class="background">
@@ -70,7 +79,7 @@
       </p>
     </section>
     <section class="sct-item">
-      <div class="item-one">
+      <div class="item-one" id="itemOne">
         <a href="./dining-room/dining-room.html"
           ><img src="./aset-Ecommerce/item-1.png" alt=""
         /></a>
@@ -192,6 +201,21 @@
         </div>
       </div>
     </section>
+    <script>
+      const btn = document.getElementById("btn");
+      const nav = document.getElementById("navMobile");
+      const overlay = document.getElementById("overlay");
+
+      btn.addEventListener("click", () => {
+        nav.classList.toggle("active");
+        overlay.classList.toggle("active");
+      });
+
+      overlay.addEventListener("click", () => {
+        nav.classList.remove("active");
+        overlay.classList.remove("active");
+      });
+    </script>
     <script src="./script.js"></script>
   </body>
 </html>
